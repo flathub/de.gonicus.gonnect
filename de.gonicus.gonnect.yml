@@ -126,7 +126,7 @@ modules:
       - --enable-ext-sound
       - --with-opus
       - --enable-libwebrtc-aec3
-      - CFLAGS=-fPIC
+      - CFLAGS=-fPIC -O3 -DNDEBUG
     sources:
       - type: git
         url: https://github.com/pjsip/pjproject.git
@@ -140,11 +140,17 @@ modules:
       - type: patch
         path: patches/pjsip-pres-crash.patch
       - type: patch
+        path: patches/pjproject-cisco-dlg-transport-pinning.patch
+      - type: patch
+        path: patches/pjproject-cisco-srtp-to-rtp-fallback.patch
+      - type: patch
         path: patches/pjsip-mwi-crash.patch
       - type: patch
         path: patches/pjsip-ice-media-ioqueue.patch
       - type: patch
         path: patches/pjsip-a7fa90f45.patch
+      - type: patch
+        path: patches/pjsip-cpu-flags.patch
   - name: openldap
     config-opts:
       - --disable-static
@@ -344,7 +350,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/gonicus/gonnect.git
-        tag: v2.5.0
-        commit: 3a99e9839cfdbc686a54750ec25468d86998b312
+        tag: v2.5.1
+        commit: 638c2987c4251550f124e9601c66b0da940a4952
     cleanup:
       - /bin/update-emojis
