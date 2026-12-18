@@ -83,8 +83,8 @@ modules:
       - install -Dm644 ../krb5.conf -t ${FLATPAK_DEST}/etc/
     sources:
       - type: archive
-        url: https://kerberos.org/dist/krb5/1.22/krb5-1.22.4.tar.gz
-        sha256: f5e132ab96875c4baeadaa14073ee90c10af30da69c1be931a19410fd47cd06d
+        url: https://kerberos.org/dist/krb5/1.22/krb5-1.22.5.tar.gz
+        sha256: b46a99a5e56ea8f027e9315dd0a149f37b72257d56c61d415d6293d43674f43d
         x-checker-data:
           type: anitya
           project-id: 13287
@@ -130,8 +130,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/pjsip/pjproject.git
-        tag: '2.17'
-        commit: 5a457451fa2712ba18e12b01738e8ff3af2b26fd
+        tag: '2.18'
+        commit: bd4a7189d83d94237b6f42f3b8274664dbe6ff94
         x-checker-data:
           type: git
           tag-pattern: ^([0-9]+\.[0-9]+(?:\.[0-9]+)?)$
@@ -239,8 +239,8 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://download.gnome.org/sources/evolution-data-server/3.60/evolution-data-server-3.60.1.tar.xz
-        sha256: 33f92d3b8822eba04c313796c0778cbb65a1a38472e857edc5f98854cca9b34c
+        url: https://download.gnome.org/sources/evolution-data-server/3.62/evolution-data-server-3.62.2.tar.xz
+        sha256: 7872fc206b682e8fd8899bb251ad8790704f7b84f3bade48700051333573253d
         x-checker-data:
           type: gnome
           name: evolution-data-server
@@ -294,8 +294,8 @@ modules:
     sources:
       - type: git
         url: https://invent.kde.org/frameworks/syntax-highlighting.git
-        tag: v6.32.0
-        commit: 3b10888aaaedb01b3c2171a098c5768c467b981c
+        tag: v6.33.0
+        commit: 1e017a960bb58a5b67652e12e64c3d06fe177505
         x-checker-data:
           type: git
           tag-pattern: ^v([0-9.]+)$
@@ -319,8 +319,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/sqlcipher/sqlcipher.git
-        tag: v4.19.0
-        commit: c4b275a47932888216bade83aff2bbc73df0ff85
+        tag: v4.22.0
+        commit: 9c847bda1c2a24f1fdec634399529253163766fc
         x-checker-data:
           type: git
           tag-pattern: ^v([0-9.]+)$
@@ -333,8 +333,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/snowballstem/snowball.git
-        tag: v3.1.1
-        commit: cd195b51e948a902a4312f023f4a14392516a543
+        tag: v3.2.1
+        commit: dfa0d1823b8dfed6ae4f16cdd04b523f281d245b
         x-checker-data:
           type: git
           tag-pattern: ^v([0-9.]+)$
